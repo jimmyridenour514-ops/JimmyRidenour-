@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jimmy Ridenour | Christian Rap Artist</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Custom styles for a focused, professional aesthetic (Royal Blue Theme) */
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f7f7f7; /* Very light, inviting background */
+            color: #1f2937; /* Dark text for contrast */
+        }
+        .text-accent-color {
+            color: #1d4ed8; /* Royal Blue */
+        }
+        .bg-card-light {
+            background-color: #ffffff; /* Pure white card backgrounds */
+        }
+        .section-separator {
+            width: 80px;
+            height: 3px;
+            background-color: #1d4ed8;
+            margin: 1.5rem auto;
+            border-radius: 9999px;
+        }
+        .hover-lift:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 10px 15px rgba(29, 78, 216, 0.3);
+            transition: all 0.3s ease-in-out;
+        }
+        .btn-primary {
+            background-color: #1d4ed8;
+            color: white;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            transition: background-color 0.3s;
+        }
+        .btn-primary:hover {
+            background-color: #1e40af; /* Slightly darker blue on hover */
+        }
+
+        /* Responsive embeds for music players */
+        .embed-container {
+            position: relative;
+            /* Using a fixed height for the Spotify widget to look professional */
+            height: 352px; 
+            overflow: hidden;
+            max-width: 100%;
+            background: #e5e5e5;
+            border-radius: 0.75rem;
+        }
+        .embed-container iframe, .embed-container object, .embed-container embed {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+        }
+        /* Style for the YouTube embed placeholder to maintain aspect ratio */
+        .video-embed-container {
+            position: relative;
+            padding-bottom: 56.25%; /* 16:9 Aspect Ratio */
+            height: 0;
+            overflow: hidden;
+            max-width: 100%;
+            background: #e5e5e5;
+            border-radius: 0.75rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: #1d4ed8;
+            font-size: 1.125rem;
+            text-align: center;
+            font-weight: 600;
+        }
+        /* Hide the instruction text when an iframe is present (after user pastes it) */
+        .video-embed-container iframe + .embed-instruction {
+            display: none;
+        }
+        /* Ensure the instruction text fills the container */
+        .embed-instruction {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background-color: #f3f4f6;
+            padding: 2rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            line-height: 1.5;
+        }
+
+
+    </style>
+</head>
+<body class="min-h-screen">
+
+    <!-- Header & Hero Section -->
+    <header class="text-center py-20 px-4 bg-gray-900 shadow-xl bg-cover bg-center" style="background-image: url('https://placehold.co/1200x500/1f2937/1d4ed8?text=Jimmy+Ridenour+Hero+Shot')">
+        <div class="max-w-4xl mx-auto bg-black bg-opacity-40 p-8 rounded-xl backdrop-blur-sm">
+            <!-- Artist Name / Logo -->
+            <h1 class="text-7xl md:text-8xl font-black mb-4 tracking-tight text-white">
+                JIMMY RIDENOUR
+            </h1>
+            <!-- Genre / Tagline -->
+            <p class="text-xl md:text-2xl text-gray-200 font-light italic">
+                Christian Rap & Hip-Hop. Faith. Flow. Foundation.
+            </p>
+
+            <!-- Call to Action -->
+            <div class="mt-8 space-y-4 sm:space-y-0 sm:space-x-4">
+                <a href="https://open.spotify.com/artist/6TQwi4hwnMrbOKJjJIdt91?si=LTAyWqFTMiOt_6HsMzK4A" target="_blank" class="inline-block py-3 px-8 btn-primary rounded-full text-lg hover-lift">
+                    Stream on Spotify
+                </a>
+                <a href="#shows" class="inline-block py-3 px-8 bg-transparent text-white border-2 border-white font-bold rounded-full text-lg hover:bg-white hover:text-gray-900 hover-lift">
+                    Book An Event
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto py-12 px-4 sm:px-6 lg:px-8">
+
+        <!-- About/Bio Section -->
+        <section id="bio" class="mb-16 text-center">
+            <h2 class="text-4xl font-bold mb-6 text-accent-color">The Message</h2>
+            <div class="section-separator"></div>
+
+            <div class="bg-card-light rounded-xl p-8 shadow-2xl">
+                
+                <p class="text-gray-700 text-lg leading-relaxed max-w-4xl mx-auto mb-6">
+                    Jimmy Ridenour isn't just a Christian Rap artist; he's a **messenger dedicated to blending lyrical depth with powerful, street-tested production**. His music cuts through the noise with clarity, addressing real-life struggles, victories, and the foundational role of faith in overcoming adversity. Jimmy's signature flow is high-energy, infectious, and always focused on shining a light in dark places.
+                </p>
+                
+                <p class="text-gray-700 text-lg leading-relaxed max-w-4xl mx-auto">
+                    Following the success of his debut EP, *Unwavering* (2024), Jimmy continues to tour and share his testimony, using Hip-Hop as the vessel to reach a generation hungry for truth. He believes in creating music that is both technically excellent and spiritually enriching. Explore the latest music and see where Jimmy is speaking next!
+                </p>
+
+                <img src="https://placehold.co/400x400/cccccc/1d4ed8?text=Jimmy+Ridenour+Photo" alt="Artist photo placeholder" class="mt-8 mx-auto rounded-full w-40 h-40 object-cover border-4 border-accent-color shadow-lg">
+            </div>
+        </section>
+        
+        <!-- Photo Gallery Section -->
+        <section id="gallery" class="mb-16">
+            <h2 class="text-4xl font-bold text-center mb-6 text-accent-color">Media & Press</h2>
+            <div class="section-separator"></div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Photo 1 Placeholder: Stage Shot -->
+                <div class="rounded-xl overflow-hidden shadow-lg hover-lift">
+                    <img src="https://placehold.co/600x400/374151/d1d5db?text=Live+Ministry+Event" alt="Jimmy Ridenour Live performance photo" class="w-full h-auto object-cover transition duration-300 transform hover:scale-105">
+                </div>
+                <!-- Photo 2 Placeholder: Portrait -->
+                <div class="rounded-xl overflow-hidden shadow-lg hover-lift">
+                    <img src="https://placehold.co/600x400/1f2937/9ca3af?text=Official+Portrait" alt="Official press photo of Jimmy Ridenour" class="w-full h-auto object-cover transition duration-300 transform hover:scale-105">
+                </div>
+                <!-- Photo 3 Placeholder: Album Art -->
+                <div class="rounded-xl overflow-hidden shadow-lg hover-lift">
+                    <img src="https://placehold.co/600x400/4b5563/e5e7eb?text=Unwavering+EP+Cover" alt="Detail of the album artwork" class="w-full h-auto object-cover transition duration-300 transform hover:scale-105">
+                </div>
+            </div>
+            
+            <p class="text-center text-gray-500 mt-6 text-sm italic">Need to contact for press? Scroll down to the Connect section!</p>
+
+        </section>
+        
+        <!-- Music Section -->
+        <section id="music" class="mb-16">
+            <h2 class="text-4xl font-bold text-center mb-6 text-accent-color">Stream the Latest Music</h2>
+            <div class="section-separator"></div>
+
+            <!-- Music Embed Grid -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                
+                <!-- SPOTIFY ARTIST EMBED (Active) -->
+                <div class="bg-card-light rounded-xl p-6 shadow-xl hover-lift border border-gray-100">
+                    <h3 class="text-2xl font-semibold mb-4 text-gray-900">Listen on Spotify</h3>
+                    <div class="embed-container">
+                        <iframe style="border-radius:12px" src="https://open.spotify.com/embed/artist/6TQwi4hwnMrbOKJjJIdt91?utm_source=generator&theme=0" width="100%" height="100%" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+                    </div>
+                    <p class="mt-4 text-gray-500 text-sm">This widget lets fans listen to your top tracks directly on the site.</p>
+                </div>
+
+                <!-- YOUTUBE VIDEO EMBED (Ready for User Embed Code) -->
+                <div class="bg-card-light rounded-xl p-6 shadow-xl hover-lift border border-gray-100">
+                    <h3 class="text-2xl font-semibold mb-4 text-gray-900">Featured Music Video</h3>
+                    
+                    <!-- !!! USER: REPLACE THIS ENTIRE BLOCK WITH YOUR YOUTUBE EMBED CODE (from the "Share -> Embed" option) !!! -->
+                    <div class="video-embed-container">
+                        <div class="embed-instruction">
+                            PASTE YOUR YOUTUBE VIDEO EMBED CODE HERE!
+                            <br><br>
+                            (Go to your video on YouTube, click "Share," then "Embed," and copy the `<iframe>` code.)
+                        </div>
+                    </div>
+                    
+                    <p class="mt-4 text-gray-500 text-sm">Embed your latest official music video here for maximum engagement.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Shows/Events Section -->
+        <section id="shows" class="mb-16">
+            <h2 class="text-4xl font-bold text-center mb-6 text-accent-color">Upcoming Ministry Dates</h2>
+            <div class="section-separator"></div>
+
+            <!-- Event List Container -->
+            <div id="event-list" class="space-y-4 max-w-3xl mx-auto">
+
+                <!-- Single Event Card 1 (Placeholder) -->
+                <div class="flex flex-col md:flex-row items-center bg-card-light rounded-xl p-5 shadow-lg border-l-4 border-accent-color hover-lift">
+                    <div class="flex-shrink-0 text-center w-full md:w-24 mb-3 md:mb-0">
+                        <span class="block text-3xl font-bold text-accent-color">05</span>
+                        <span class="block text-sm text-gray-500 uppercase">Feb</span>
+                    </div>
+                    <div class="flex-grow md:ml-6 text-center md:text-left">
+                        <h3 class="text-xl font-semibold text-gray-900">Youth Revival Night</h3>
+                        <p class="text-gray-600">The Faith Center, Charlotte, NC</p>
+                    </div>
+                    <a href="#" class="mt-3 md:mt-0 md:ml-auto inline-block py-2 px-6 btn-primary rounded-full text-sm hover-lift">
+                        Details & Map
+                    </a>
+                </div>
+
+                <!-- Single Event Card 2 (Placeholder) -->
+                <div class="flex flex-col md:flex-row items-center bg-card-light rounded-xl p-5 shadow-lg border-l-4 border-accent-color hover-lift">
+                    <div class="flex-shrink-0 text-center w-full md:w-24 mb-3 md:mb-0">
+                        <span class="block text-3xl font-bold text-accent-color">22</span>
+                        <span class="block text-sm text-gray-500 uppercase">Mar</span>
+                    </div>
+                    <div class="flex-grow md:ml-6 text-center md:text-left">
+                        <h3 class="text-xl font-semibold text-gray-900">The Hope Festival</h3>
+                        <p class="text-gray-600">Main Stage Performance | Knoxville, TN</p>
+                    </div>
+                    <a href="#" class="mt-3 md:mt-0 md:ml-auto inline-block py-2 px-6 btn-primary rounded-full text-sm hover-lift">
+                        Tickets
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Contact & Social Media Section (Fully Linked) -->
+        <section id="contact" class="text-center">
+            <h2 class="text-4xl font-bold mb-6 text-accent-color">Connect With Jimmy</h2>
+            <div class="section-separator"></div>
+
+            <p class="text-gray-700 text-lg mb-8 max-w-2xl mx-auto">
+                Follow the journey for daily inspiration and music updates. For bookings, ministry opportunities, or press inquiries, please email: <a href="mailto:jimmyridenour514@gmail.com" class="text-accent-color hover:underline">jimmyridenour514@gmail.com</a>
+            </p>
+
+            <!-- Social Media Icons -->
+            <div class="flex justify-center space-x-6 text-2xl">
+                
+                <!-- Spotify (Linked) -->
+                <a href="https://open.spotify.com/artist/6TQwi4hwnMrbOKJjJIdt91?si=LTAyWqFTMiOt_6HsMzK4A" target="_blank" class="text-green-600 hover:text-accent-color hover-lift p-3 rounded-full bg-white shadow-md">
+                    <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.118 16.969c-.19.31-.568.414-.878.223-2.516-1.558-5.618-1.89-9.336-1.028-.359.083-.715-.145-.798-.505-.083-.359.145-.715.505-.798 4.097-.946 7.525-.561 10.378 1.155.309.19.414.568.223.878zM18.84 14.205c-.235.385-.719.508-1.104.273-3.14-1.928-7.85-2.42-11.233-1.428-.426.126-.87-.091-.996-.517-.126-.426.091-.87.517-.996 3.868-1.15 8.948-.616 12.44 1.558.385.235.508.719.273 1.104zM18.82 9.077c-.234.383-.719.505-1.101.267-4.102-2.518-10.222-3.193-14.887-1.996-.427.106-.867-.11-.973-.537-.106-.427.11-.867.537-.973 5.09-1.282 11.758-0.57 16.388 2.215.383.235.505.719.267 1.101z"/></svg>
+                </a>
+                
+                <!-- Instagram (Placeholder) -->
+                <a href="#" target="_blank" class="text-pink-600 hover:text-accent-color hover-lift p-3 rounded-full bg-white shadow-md">
+                    <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.013 4.85.071 1.17.062 1.936.248 2.593.494.659.255 1.28.6 1.84 1.16.56.561.905 1.182 1.16 1.841.248.657.433 1.423.494 2.593.058 1.266.071 1.646.071 4.85s-.013 3.584-.071 4.85c-.061 1.17-.247 1.936-.494 2.593-.255.659-.6 1.28-1.16 1.84-.561.56-.905 1.182-1.16 1.841-.248.657-.433 1.423-.494 2.593-.058 1.266-.071 1.646-.071 4.85zM12 4.419c-4.418 0-7.981 3.564-7.981 7.981s3.563 7.981 7.981 7.981 7.981-3.564 7.981-7.981-3.563-7.981-7.981-7.981zm0 14.51c-3.665 0-6.657-2.992-6.657-6.657s2.992-6.657 6.657-6.657 6.657 2.992 6.657 6.657-2.992 6.657-6.657 6.657zm5.558-11.776a1.327 1.327 0 1 1-2.654 0 1.327 1.327 0 0 1 2.654 0z"/></svg>
+                </a>
+
+                <!-- Facebook (Linked) -->
+                <a href="https://www.facebook.com/profile.php?id=61566520776645" target="_blank" class="text-blue-600 hover:text-accent-color hover-lift p-3 rounded-full bg-white shadow-md">
+                    <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm3 8h-1.609c-.886 0-1.175.215-1.175.992v1.549h2.784l-.454 2.768h-2.33v7.356h-2.883v-7.356H8.508v-2.768h1.825v-1.996c0-2.345 1.119-3.597 3.69-3.597l2.157.009v2.502h-1.54z"/></svg>
+                </a>
+
+                <!-- YouTube (Linked) -->
+                <a href="https://youtube.com/@jimmyridenour812?si=0GMOALfsDdpaDPGG" target="_blank" class="text-red-700 hover:text-accent-color hover-lift p-3 rounded-full bg-white shadow-md">
+                    <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.66 14.561c-.34.34-1.233.34-1.573 0-1.22-1.22-3.21-1.22-4.43 0-.34.34-1.233.34-1.573 0-.34-.34-.34-1.233 0-1.573 1.95-1.95 5.14-1.95 7.09 0 .34.34.34 1.233 0 1.573zm-4.787-4.787c.34-.34 1.233-.34 1.573 0 1.95 1.95 5.14 1.95 7.09 0 .34-.34 1.233-.34 1.573 0 .34.34.34 1.233 0 1.573-2.92 2.92-7.77 2.92-10.69 0-.34-.34-.34-1.233 0-1.573z"/></svg>
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-gray-900 mt-16 py-8 text-center text-gray-400 text-sm border-t border-accent-color/40">
+        <p>&copy; 2025 Jimmy Ridenour. All Rights Reserved. | Site built for **Zero Cost**.</p>
+    </footer>
+
+    <script>
+        // Optional: Simple script for smooth scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+
+</body>
+</html>
